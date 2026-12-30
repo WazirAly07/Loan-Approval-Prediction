@@ -2,25 +2,25 @@
 
 An end-to-end **Machine Learning** project that predicts whether a loan application will be **Approved ✅** or **Not Approved ❌**, complete with an interactive **ipywidgets** form for real-time predictions.
 
-> 🚀 **This is my first AI / Machine Learning project**, built while learning Data Science & Machine Learning with Python (Day 27 — Prime Classes).
+>  **This is my first AI / Machine Learning project**, built while learning Data Science & Machine Learning with Python (Day 27 — Prime Classes).
 
 ![Loan Approval Prediction Screenshot](screenshot.png)
 
 ---
 
-## ✨ Features
+##  Features
 
-- 🧹 **Data Cleaning** — missing values handled with `SimpleImputer` (mean for numerical, most-frequent for categorical)
-- 📊 **Exploratory Data Analysis (EDA)** — pie chart, bar plots, histograms, box plots and correlation heatmap
-- 🔤 **Encoding** — `LabelEncoder` for Education Level & Target, `OneHotEncoder` for categorical features
-- 🛠️ **Feature Engineering** — `DTI_Ratio__sq`, `Credit_Score__sq`, `Applicant_Income_lpg`
-- ⚖️ **Feature Scaling** — `StandardScaler`
-- 🤖 **Model Comparison** — Logistic Regression, K-Nearest Neighbors (KNN), Gaussian Naive Bayes
-- 🎛️ **Interactive Prediction Form** — 18 input boxes + Predict button using `ipywidgets`
+-  **Data Cleaning** — missing values handled with `SimpleImputer` (mean for numerical, most-frequent for categorical)
+-  **Exploratory Data Analysis (EDA)** — pie chart, bar plots, histograms, box plots and correlation heatmap
+-  **Encoding** — `LabelEncoder` for Education Level & Target, `OneHotEncoder` for categorical features
+-  **Feature Engineering** — `DTI_Ratio__sq`, `Credit_Score__sq`, `Applicant_Income_lpg`
+-  **Feature Scaling** — `StandardScaler`
+-  **Model Comparison** — Logistic Regression, K-Nearest Neighbors (KNN), Gaussian Naive Bayes
+-  **Interactive Prediction Form** — 18 input boxes + Predict button using `ipywidgets`
 
 ---
 
-## 📂 Dataset
+##  Dataset
 
 `loan_approval_data.csv` — **1,000 loan applications** with **20 columns**, including:
 
@@ -32,7 +32,7 @@ An end-to-end **Machine Learning** project that predicts whether a loan applicat
 
 ---
 
-## 📈 Model Results
+##  Model Results
 
 | Model | Accuracy |
 |-------|----------|
@@ -44,7 +44,7 @@ An end-to-end **Machine Learning** project that predicts whether a loan applicat
 
 ---
 
-## 🚀 How to Run
+##  How to Run
 
 ```bash
 # 1. Install dependencies
@@ -58,7 +58,7 @@ Run all cells from top to bottom. The last cell shows the **interactive Loan App
 
 ---
 
-## 🧰 Tech Stack
+## Tech Stack
 
 - **Language:** Python
 - **Libraries:** Pandas, NumPy, Scikit-learn, Matplotlib, Seaborn, ipywidgets
